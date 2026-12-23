@@ -1,0 +1,22 @@
+card:
+  id: "010"
+  name: "Sicily Granary"
+  element: Optimates
+  base_type: Object
+  type: Province
+  subtype: "Province"
+  text:
+    - "Tap to create ⚖."
+    - "\"Sicily was the first province of Rome, and the nurse of the Roman people.\" — Cicero"
+  source: "Cicero, Against Verres"
+  prompt:
+    - "Use an 11:19 vertical Tarot aspect ratio for the output image."
+    - "Strictly authentic 1st-century BC Roman Pompeian fresco painting on weathered cream travertine lime plaster with subtle mineral texture and hairline fresco craquelure — NO modern 3D CGI, NO glossy digital fantasy polish, NO clean vector gradients."
+    - "Use flat matte mineral fresco pigments (Pompeian ochre, Tyrian senatorial purple, Egyptian blue, olive laurel green, terracotta, chalk white, burnt umber)."
+    - "Frame the central vertical fresco panel with an authentic Roman geometric mosaic border (interlocking Greek-key meander and braided guilloche in ivory, Tyrian purple, ochre, and charcoal tesserae, crowned by a small carved classical pediment)."
+    - "The card name goes in the upper left in classical Roman epigraphic capitals (dark charcoal ink) with a slightly larger Tyrian purple and gold-ochre initial S: SICILY GRANARY."
+    - "Leave the bottom-left corner blank (no cost for a Province)."
+    - "The type line goes in the lower right in dark Roman serif calligraphy: Province."
+    - "Place the text box directly on the weathered cream plaster below the fresco panel with faint hand-ruled terracotta lines, containing the rules text followed by the italicized historical quote."
+    - "Fresco scene: Golden Sicilian grain fields beneath an ancient limestone temple overlooking the Mediterranean. Painted in authentic 1st-century BC Pompeian fresco brushwork on aged lime plaster."
+    - "Frame the entire card with a thin hand-painted dark umber and Tyrian purple outer border."

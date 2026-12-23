@@ -1,0 +1,26 @@
+card:
+  id: "027"
+  name: "Lucius Cornelius Sulla"
+  element: Optimates
+  base_type: Object
+  type: Senator
+  subtype: "Dictator"
+  cost: "5⚖⚖"
+  attack: 5
+  defense: 4
+  combat: "5/4"
+  text:
+    - "When Sulla enters play, destroy target Senator and gain 2 Tyranny. Tap: Destroy target tapped Senator (gain 1 Tyranny)."
+    - "\"No friend ever served me, and no enemy ever wronged me, whom I have not repaid in full.\" — Plutarch"
+  source: "Plutarch, Life of Sulla"
+  prompt:
+    - "Use an 11:19 vertical Tarot aspect ratio for the output image."
+    - "Strictly authentic 1st-century BC Roman Pompeian fresco painting on weathered cream travertine lime plaster with subtle mineral texture and hairline fresco craquelure — NO modern 3D CGI, NO glossy digital fantasy polish, NO clean vector gradients."
+    - "Use flat matte mineral fresco pigments (Pompeian ochre, Tyrian senatorial purple, Egyptian blue, olive laurel green, terracotta, chalk white, burnt umber)."
+    - "Frame the central vertical fresco panel with an authentic Roman geometric mosaic border (interlocking Greek-key meander and braided guilloche in ivory, Tyrian purple, ochre, and charcoal tesserae, crowned by a small carved classical pediment)."
+    - "The card name goes in the upper left in classical Roman epigraphic capitals (dark charcoal ink) with a slightly larger Tyrian purple and gold-ochre initial L: LUCIUS CORNELIUS SULLA."
+    - "The cost goes in the lower left in dark Roman serif calligraphy: 5⚖⚖."
+    - "The type line goes in the lower right in dark Roman serif calligraphy: Senator — 5/4."
+    - "Place the text box directly on the weathered cream plaster below the fresco panel with faint hand-ruled terracotta lines, containing the rules text followed by the italicized historical quote."
+    - "Fresco scene: Cold, imperious Sulla in crimson-and-gold dictatorial cloak pointing toward a marble pillar posted with a wax proscription list. Painted in authentic 1st-century BC Pompeian fresco brushwork on aged lime plaster."
+    - "Frame the entire card with a thin hand-painted dark umber and Tyrian purple outer border."

@@ -1,0 +1,26 @@
+card:
+  id: "025"
+  name: "Marcus Tullius Cicero"
+  element: Optimates
+  base_type: Object
+  type: Senator
+  subtype: "Consul"
+  cost: "4⚖⚖"
+  attack: 1
+  defense: 4
+  combat: "1/4"
+  text:
+    - "Tap: Veto target Decree unless its controller pays 2. Senators you control cannot be swayed this turn."
+    - "\"O tempora! O mores!\" — Cicero"
+  source: "Cicero, First Catilinarian Oration"
+  prompt:
+    - "Use an 11:19 vertical Tarot aspect ratio for the output image."
+    - "Strictly authentic 1st-century BC Roman Pompeian fresco painting on weathered cream travertine lime plaster with subtle mineral texture and hairline fresco craquelure — NO modern 3D CGI, NO glossy digital fantasy polish, NO clean vector gradients."
+    - "Use flat matte mineral fresco pigments (Pompeian ochre, Tyrian senatorial purple, Egyptian blue, olive laurel green, terracotta, chalk white, burnt umber)."
+    - "Frame the central vertical fresco panel with an authentic Roman geometric mosaic border (interlocking Greek-key meander and braided guilloche in ivory, Tyrian purple, ochre, and charcoal tesserae, crowned by a small carved classical pediment)."
+    - "The card name goes in the upper left in classical Roman epigraphic capitals (dark charcoal ink) with a slightly larger Tyrian purple and gold-ochre initial M: MARCUS TULLIUS CICERO."
+    - "The cost goes in the lower left in dark Roman serif calligraphy: 4⚖⚖."
+    - "The type line goes in the lower right in dark Roman serif calligraphy: Senator — 1/4."
+    - "Place the text box directly on the weathered cream plaster below the fresco panel with faint hand-ruled terracotta lines, containing the rules text followed by the italicized historical quote."
+    - "Fresco scene: Marcus Tullius Cicero standing on the marble steps of the Roman Curia in a purple-bordered toga, arm outstretched in fiery oratory before seated senators. Painted in authentic 1st-century BC Pompeian fresco brushwork on aged lime plaster."
+    - "Frame the entire card with a thin hand-painted dark umber and Tyrian purple outer border."

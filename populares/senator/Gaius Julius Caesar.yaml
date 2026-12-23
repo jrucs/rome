@@ -1,0 +1,26 @@
+card:
+  id: "077"
+  name: "Gaius Julius Caesar"
+  element: Populares
+  base_type: Object
+  type: Senator
+  subtype: "Dictator"
+  cost: "5⚑⚑"
+  attack: 4
+  defense: 4
+  combat: "4/4"
+  text:
+    - "When Caesar enters play, sway target Senator or destroy target Senator and gain 1 Tyranny."
+    - "\"Alea iacta est — the die is cast.\" — Suetonius"
+  source: "Suetonius, Life of Julius Caesar"
+  prompt:
+    - "Use an 11:19 vertical Tarot aspect ratio for the output image."
+    - "Strictly authentic 1st-century BC Roman Pompeian Third Style fresco painting on deep weathered cinnabar-red / terracotta-crimson lime plaster with subtle mineral texture and hairline craquelure — NO modern 3D CGI, NO glossy digital fantasy polish, NO clean vector gradients."
+    - "Use luminous matte mineral fresco pigments (warm ochre gold, bone white, bronze, scarlet, obsidian indigo, olive laurel, burnt umber) glowing off the deep Pompeian red plaster."
+    - "Frame the central vertical fresco panel with an authentic Roman geometric mosaic border (interlocking Greek-key meander and braided guilloche in bone white, ochre gold, obsidian black, and terracotta tesserae, crowned by a small carved classical pediment)."
+    - "The card name goes in the upper left in classical Roman epigraphic capitals (pale ivory-white ink) with a slightly larger burnished gold-ochre initial G: GAIUS JULIUS CAESAR."
+    - "The cost goes in the lower left in pale ivory-white Roman serif calligraphy: 5⚑⚑."
+    - "The type line goes in the lower right in pale ivory-white Roman serif calligraphy: Senator — 4/4."
+    - "Place the text box directly on the weathered Pompeian red plaster below the fresco panel with faint pale ochre hand-ruled lines, containing the rules text followed by the italicized historical quote."
+    - "Fresco scene: Julius Caesar in bronze muscle cuirass and scarlet cloak, laurel-crowned, standing at the banks of the Rubicon beside a golden aquila and marching legionaries. Painted in authentic 1st-century BC Pompeian fresco brushwork on aged lime plaster."
+    - "Frame the entire card with a thin weathered ochre-gold and bone-white outer border."

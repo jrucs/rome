@@ -6,10 +6,10 @@ A JRUCS card set (**100 unique cards**, two 50-card decks: **Optimates `⚖`** v
 
 ## Setup: The Starting Senators
 
-- Each player begins the game with **5 zero-cost Senators** already in play on their side of the Curia (*Pedarii* / junior senators).
+- Each player begins the game with **5 named zero-cost Senators** already in play on their side of the Curia.
 - Each player draws a **10-card starting hand** from the remaining 45 cards of their 50-card deck.
-- Decks also contain **non-zero-cost Senators** (named statesmen, generals, tribunes, and patrician heavyweights) that you pay to play later—reinforcing your Senate bench and unlocking faction abilities.
-- Senators are **Objects** that can be **tapped** for votes/resources, **swayed** (taken control of by a rival), **protected**, or **killed**.
+- Decks also contain **8 named non-zero-cost Senators** (heavyweight statesmen, generals, tribunes, and dictators) that you pay to play later—reinforcing your Senate bench and unlocking faction abilities.
+- Every Senator in the set is a real historical Roman Senator. Senators are **Objects** that can be **tapped** for votes/resources, **swayed** (taken control of by a rival), **protected**, or **killed**.
 
 ---
 
@@ -32,14 +32,42 @@ A JRUCS card set (**100 unique cards**, two 50-card decks: **Optimates `⚖`** v
 ## Factions: Optimates (`⚖`) vs. Populares (`⚑`)
 
 ### Optimates (`⚖`) — *Tradition, Law, Institutional Power*
-- **Historical Roster:** Cicero, Cato the Younger, Pompey Magnus, Sulla, Marcus Junius Brutus, Bibulus, Scipio Nasica, Hortensius.
 - **Identity:** *Mos maiorum* (ancestral custom), the courts, Censors, aristocratic patronage, filibusters, and constitutional vetoes—with Sulla's proscriptions and *Senatus Consultum Ultimum* as their ruthless fallback.
-- **Strengths:** Clean vetoes/removal, defensive lictors, Senator protection, strong civic laws, and patrician patronage to sway backbenchers.
+- **Strengths:** Clean vetoes/removal, defensive lictors, Senator protection, strong civic laws, and patrician patronage to sway rivals.
+- **Starting Senators (Cost `0`, start in play):**
+  1. **Marcus Calpurnius Bibulus** — Stubborn co-consul who obstructs legislation by "watching the skies" for omens
+  2. **Lucius Domitius Ahenobarbus** — High-born patrician stalwart and fierce rival of Caesar
+  3. **Quintus Caecilius Metellus Scipio** — Pompey's father-in-law and pillar of the old nobility
+  4. **Marcus Favonius** — Fearless floor debater and devoted follower of Cato
+  5. **Servius Sulpicius Rufus** — Renowned jurist, peacemaker, and constitutional scholar
+- **Paid Senators (Cost `1`–`5`, played from hand):**
+  6. **Gaius Cassius Longinus** (`2`) — Sharp strategist and co-leader of the Liberators
+  7. **Quintus Hortensius Hortalus** (`2`) — "King of the Courts," master orator and defender of patricians
+  8. **Lucius Licinius Lucullus** (`3`) — Wealthy conqueror of the East and patron of libraries & public gardens
+  9. **Marcus Junius Brutus** (`3`) — Stoic tyrannicide and emblem of *Libertas*
+  10. **Marcus Porcius Cato** (`3`) — Incorruptible Stoic filibusterer; cannot be bribed or swayed
+  11. **Marcus Tullius Cicero** (`4`) — *Pater Patriae*, master of the Rostra and exposer of conspiracies
+  12. **Gnaeus Pompeius Magnus** (`4`) — Three-time triumphator and champion of the Senate's legions
+  13. **Lucius Cornelius Sulla** (`5`) — Ruthless Dictator and author of the Proscriptions (dark Path 1 pivot)
 
 ### Populares (`⚑`) — *Reform, Crowd, Ambition*
-- **Historical Roster:** Julius Caesar, Tiberius & Gaius Gracchus, Gaius Marius, Marcus Licinius Crassus, Mark Antony, Publius Clodius, Catiline.
 - **Identity:** Tribunes of the Plebs, grain doles, agrarian reform, equestrian wealth, urban crowds, and veteran legions loyal to their general rather than the Senate.
 - **Strengths:** Fast resource bursts (Crassus's gold, provincial loot), aggressive legions, populist public works (grain fleets, baths, roads), and high-impact bribes/demagoguery to flip Senators.
+- **Starting Senators (Cost `0`, start in play):**
+  1. **Gaius Scribonius Curio** — Brilliant, debt-ridden tribune who vetoes the Senate from within
+  2. **Marcus Caelius Rufus** — Witty, reckless young orator and tribune
+  3. **Aulus Hirtius** — Caesar's loyal lieutenant, consul, and chronicler
+  4. **Gaius Vibius Pansa** — Steadfast Populares senator and organizer
+  5. **Lucius Cornelius Balbus** — Wealthy *homo novus* from Gades, quiet political fixer
+- **Paid Senators (Cost `1`–`5`, played from hand):**
+  6. **Publius Clodius Pulcher** (`2`) — Patrician turned Tribune; master of street gangs and free grain
+  7. **Lucius Sergius Catilina** (`2`) — Desperate patrician conspirator promising total debt cancellation
+  8. **Tiberius Sempronius Gracchus** (`3`) — Martyr of agrarian land reform via the Plebeian Assembly
+  9. **Gaius Sempronius Gracchus** (`3`) — Architect of the grain dole, roads, and equestrian courts
+  10. **Marcus Antonius** (`3`) — Tribune, cavalry commander, and thunderous funeral orator
+  11. **Marcus Licinius Crassus** (`4`) — Richest man in Rome; buys votes, elections, and loyalty across the aisle
+  12. **Gaius Marius** (`4`) — Seven-time Consul and reformer of the Roman legions
+  13. **Gaius Julius Caesar** (`5`) — Conqueror of Gaul and Rubicon-crosser; dangerous on all three win paths
 
 ---
 
@@ -59,7 +87,8 @@ A JRUCS card set (**100 unique cards**, two 50-card decks: **Optimates `⚖`** v
 
 ## Shared Mechanics (JRUCS-Native)
 
-- **Glass Counters:** Used for **Influence** placed on Senators to sway them across the aisle, and **Tyranny** counters.
-- **Overhead Phase:** Collect bonuses from controlled Senators and Public Works, pay Legion upkeep, and negotiate/trade tokens.
-- **The Consulship:** Whoever controls the most Senators at the start of a round holds the **Consulship** (e.g., draw 1 extra card or veto 1 Event).
-- **Tyranny:** Gained when you kill a Senator via Proscription/Assassination or march a Legion inside the *Pomerium*. Having Tyranny blocks a **Path 2 (Fair Governance)** victory until cleared by a Reform/Atonement card (e.g., *Censor's Lustrum* or *Restitutio*).
+- **Swaying & Influence Counters:** Cards either **Sway** a rival Senator directly (you gain control of it, tapped, on your side of the Curia) or place **Influence counters** (glass counters) on it. Whenever a Senator has **Influence counters ≥ its Defense**, you immediately **Sway** it and remove the Influence counters.
+- **Combat & Killing Senators:** Forces and Senators have `Attack/Defense`. Forces may attack opposing Senators directly (or opposing Forces/players); defenders may block to protect their Senate bench.
+- **The Consulship:** At the start of your **Overhead** phase, if you control **more Senators than any opponent**, you hold the **Consulship** for the turn and draw **1 extra card** during your Draw phase.
+- **Tyranny:** Gained (tracked with glass counters) when you play ruthless cards (Proscriptions, Crossing the Rubicon, Bribe the Jury, Sulla, Clodius, Catiline, etc.). Having **1+ Tyranny** blocks a **Path 2 (Public Works)** victory until cleared by a reform/atonement card (*Censor's Lustrum*, *Temple of Concord*, *Caesar's Clemency*, *Lex Agraria*, *Public Baths*).
+- **Complete Card List:** See [`ROSTER.md`](ROSTER.md) for all **100 unique cards** (`optimates/` #001–#050, `populares/` #051–#100).

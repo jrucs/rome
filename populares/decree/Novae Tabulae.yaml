@@ -1,0 +1,23 @@
+card:
+  id: "097"
+  name: "Novae Tabulae"
+  element: Populares
+  base_type: Event
+  type: Decree
+  subtype: "Debt Reform"
+  cost: "3⚑"
+  text:
+    - "Each player discards 2 cards, then you draw 3 cards."
+    - "\"Clean slates! Burn the debt ledgers in the Forum!\" — Sallust"
+  source: "Sallust, Conspiracy of Catiline"
+  prompt:
+    - "Use an 11:19 vertical Tarot aspect ratio for the output image."
+    - "Strictly authentic 1st-century BC Roman Pompeian Third Style fresco painting on deep weathered cinnabar-red / terracotta-crimson lime plaster with subtle mineral texture and hairline craquelure — NO modern 3D CGI, NO glossy digital fantasy polish, NO clean vector gradients."
+    - "Use luminous matte mineral fresco pigments (warm ochre gold, bone white, bronze, scarlet, obsidian indigo, olive laurel, burnt umber) glowing off the deep Pompeian red plaster."
+    - "Frame the central vertical fresco panel with an authentic Roman geometric mosaic border (interlocking Greek-key meander and braided guilloche in bone white, ochre gold, obsidian black, and terracotta tesserae, crowned by a small carved classical pediment)."
+    - "The card name goes in the upper left in classical Roman epigraphic capitals (pale ivory-white ink) with a slightly larger burnished gold-ochre initial N: NOVAE TABULAE."
+    - "The cost goes in the lower left in pale ivory-white Roman serif calligraphy: 3⚑."
+    - "The type line goes in the lower right in pale ivory-white Roman serif calligraphy: Decree."
+    - "Place the text box directly on the weathered Pompeian red plaster below the fresco panel with faint pale ochre hand-ruled lines, containing the rules text followed by the italicized historical quote."
+    - "Fresco scene: Wax debt tablets blazing in a bronze brazier on the Forum pavement as cheering debtors raise their hands. Painted in authentic 1st-century BC Pompeian fresco brushwork on aged lime plaster."
+    - "Frame the entire card with a thin weathered ochre-gold and bone-white outer border."

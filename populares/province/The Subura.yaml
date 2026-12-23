@@ -1,0 +1,22 @@
+card:
+  id: "052"
+  name: "The Subura"
+  element: Populares
+  base_type: Object
+  type: Province
+  subtype: "District"
+  text:
+    - "Tap to create ⚑. Tap: Target Force gets +1/+0 until end of turn."
+    - "\"In the narrow alleys of the Subura, Caesar dwelt among the common folk of Rome.\" — Suetonius"
+  source: "Suetonius, Life of Julius Caesar"
+  prompt:
+    - "Use an 11:19 vertical Tarot aspect ratio for the output image."
+    - "Strictly authentic 1st-century BC Roman Pompeian Third Style fresco painting on deep weathered cinnabar-red / terracotta-crimson lime plaster with subtle mineral texture and hairline craquelure — NO modern 3D CGI, NO glossy digital fantasy polish, NO clean vector gradients."
+    - "Use luminous matte mineral fresco pigments (warm ochre gold, bone white, bronze, scarlet, obsidian indigo, olive laurel, burnt umber) glowing off the deep Pompeian red plaster."
+    - "Frame the central vertical fresco panel with an authentic Roman geometric mosaic border (interlocking Greek-key meander and braided guilloche in bone white, ochre gold, obsidian black, and terracotta tesserae, crowned by a small carved classical pediment)."
+    - "The card name goes in the upper left in classical Roman epigraphic capitals (pale ivory-white ink) with a slightly larger burnished gold-ochre initial T: THE SUBURA."
+    - "Leave the bottom-left corner blank (no cost for a Province)."
+    - "The type line goes in the lower right in pale ivory-white Roman serif calligraphy: Province."
+    - "Place the text box directly on the weathered Pompeian red plaster below the fresco panel with faint pale ochre hand-ruled lines, containing the rules text followed by the italicized historical quote."
+    - "Fresco scene: Crowded multi-story Roman insulae, hanging crimson banners, and torchlit market stalls in the lively Subura valley. Painted in authentic 1st-century BC Pompeian fresco brushwork on aged lime plaster."
+    - "Frame the entire card with a thin weathered ochre-gold and bone-white outer border."
